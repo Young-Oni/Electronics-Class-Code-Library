@@ -1,1 +1,24 @@
+# Project: Arduino Electronic Piano
 
+## Purpose 
+Build a simple electronic piano using an Arduino, four push buttons, and a buzzer. Each button plays a different musical note when pressed.
+
+## Components
+- Arduino Uno
+- Breadboard
+- 4 Push Buttons
+- Piezo Buzzer (Passive)
+- Jumper Wires
+
+## Wiring
+- 
+ 
+## How It Works
+1. 
+
+## Challenges: Try It Yourself!
+**Challenge 1:** 
+- 
+
+##What I Learned
+- 
