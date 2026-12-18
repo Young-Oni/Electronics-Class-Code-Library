@@ -31,17 +31,21 @@ Build an interactive reaction-time game using an Arduino, an LED, a push button,
 - LCD RW → GND
 - LCD VO → Middle pin of 10kΩ potentiometer
 - Potentiometer outer pins → 5V and GND
+- LCD A (Anode) → 5V through a 220Ω resistor
+- LCD K (Cathode) → GND
 
 ### LED Connection
-LED positive leg (long leg) → Digital Pin 10
-LED negative leg (short leg) → Resistor
-Other end of resistor → GND
-Button Connection
-One button terminal → Digital Pin 9
-Other button terminal → GND
+- LED positive leg (long leg) → Digital Pin 10
+- LED negative leg (short leg) → Resistor
+- Other end of resistor → GND
+
+### Button Connection
+- One button terminal → Digital Pin 9
+- Other button terminal → GND
+  
 ### Buzzer Connection
-Buzzer positive (+) → Digital Pin 4
-Buzzer negative (-) → GND
+- Buzzer positive (+) → Digital Pin 4
+- Buzzer negative (-) → GND
 
 Note: The code uses INPUT_PULLUP, so an external resistor is not required for the button. The LED needs a current-limiting resistor. The LCD backlight connections depend on your particular LCD module, so follow its wiring specifications.
 
@@ -60,43 +64,43 @@ To play again, press the Arduino RESET button.
 ## Challenges: Try It Yourself!
 
 ### Challenge 1: Change the LED Pin
-Change the LED pin assignment from 10 to another digital pin.
-Remember to move the LED wire to the matching pin on your Arduino.
+- Change the LED pin assignment from 10 to another digital pin.
+- Remember to move the LED wire to the matching pin on your Arduino.
 
 ### Challenge 2: Change the Waiting Time
-Find the random(2000, 5000) section.
-Change the minimum and maximum waiting times.
-Can you make the player wait longer or shorter before the LED turns ON?
+- Find the random(2000, 5000) section.
+- Change the minimum and maximum waiting times.
+- Can you make the player wait longer or shorter before the LED turns ON?
 
 ### Challenge 3: Customize the LCD Messages
-Change "GET READY..." to a message of your choice.
-Change "TOO EARLY!" to something funny.
-Can you create your own messages for the different reaction-time ratings?
+- Change "GET READY..." to a message of your choice.
+- Change "TOO EARLY!" to something funny.
+- Can you create your own messages for the different reaction-time ratings?
 
 ### Challenge 4: Change the Buzzer Sounds
-Experiment with the frequency values used in the tone() commands.
-Can you create a different starting signal?
-Can you make the warning sound lower or higher?
+- Experiment with the frequency values used in the tone() commands.
+- Can you create a different starting signal?
+- Can you make the warning sound lower or higher?
 
 ### Challenge 5: Change the Reaction-Time Ratings
-Experiment with the reaction-time thresholds.
-Can you create your own performance ratings?
-What happens when you change the time ranges?
+- Experiment with the reaction-time thresholds.
+- Can you create your own performance ratings?
+- What happens when you change the time ranges?
 
 ### Bonus Challenge: Become a Reaction-Time Champion!
-Can you modify the game to allow multiple attempts without pressing the Arduino RESET button?
-Can you keep track of the player's best reaction time?
-Can you display their best score on the LCD?
+- Can you modify the game to allow multiple attempts without pressing the Arduino RESET button?
+- Can you keep track of the player's best reaction time?
+- Can you display their best score on the LCD?
 
 ## What I Learned
-How to use a 16x2 Liquid Crystal Display (LCD).
-How to display text and numbers on an LCD.
-How to use lcd.setCursor() to position text.
-How to use lcd.print() to display information.
-How to use a push button as a digital input.
-How to use INPUT_PULLUP to read button states.
-How to use millis() to measure elapsed time.
-How to generate random numbers using random().
-How to use conditional statements to evaluate results.
-How to generate sounds using tone().
-How to combine multiple electronic components into an interactive project.
+- How to use a 16x2 Liquid Crystal Display (LCD).
+- How to display text and numbers on an LCD.
+- How to use lcd.setCursor() to position text.
+- How to use lcd.print() to display information.
+- How to use a push button as a digital input.
+- How to use INPUT_PULLUP to read button states.
+- How to use millis() to measure elapsed time.
+- How to generate random numbers using random().
+- How to use conditional statements to evaluate results.
+- How to generate sounds using tone().
+- How to combine multiple electronic components into an interactive project.
