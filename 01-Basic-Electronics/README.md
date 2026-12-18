@@ -40,7 +40,7 @@ Make an LED turn ON and OFF repeatedly
 - Can you make the second LED stay ON all the time?
 - Can you give it its own blinking pattern?
 
-##What I Learned
+## What I Learned
 - How to configure Arduino digital pins.
 - The difference between HIGH and LOW signals.
 - How to use digitalWrite() and delay().
