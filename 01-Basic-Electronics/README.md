@@ -1,4 +1,5 @@
 **Project: LED Blink**
+
 Purpose: Make and LED turn ON and OFF repeatedly
 
 **Components**
