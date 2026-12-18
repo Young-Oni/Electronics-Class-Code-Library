@@ -25,4 +25,5 @@ Make and LED turn ON and OFF repeatedly
 
 ## Challenges: Try It Yourself!
 **Challenge 1:** Rename Your LED
+
 **Challenge 2:** Change the LED Pin
