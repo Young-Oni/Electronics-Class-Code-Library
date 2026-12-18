@@ -29,11 +29,11 @@ Build a simple electronic piano using an Arduino, four push buttons, and a buzze
 8. When no buttons are pressed, the buzzer stops making sound.
 
 ## Challenges: Try It Yourself!
-**Challenge 1:** Change the Musical Notes
+#### Challenge 1: Change the Musical Notes
 - Experiment with the frequency values assigned to each musical note.
 - Can you make the buzzer play higher or lower sounds?
 
-**Challenge 2:** Add Another Button
+#### Challenge 2: Add Another Button
 - Connect a fifth button to an available digital pin.
 - Give it its own musical note.
 - Update the code to recognize the new button.
