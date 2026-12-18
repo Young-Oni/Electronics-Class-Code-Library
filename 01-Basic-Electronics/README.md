@@ -24,18 +24,18 @@ Make an LED turn ON and OFF repeatedly
 6. The cycle repeats continuously.
 
 ## Challenges: Try It Yourself!
-**Challenge 1:** Rename Your LED
+#### Challenge 1: Rename Your LED
 - Change LED_Blink to a different name.
 - Make sure you update the name everywhere it appears in your code.
 
-**Challenge 2:** Change the LED Pin
+#### Challenge 2: Change the LED Pin
 - Change the pin assignment from 8 to 7.
 - Move the LED wire to digital pin 7 on your Arduino.
 
-**Challenge 3:** Speed Up/Slow Down the Blink
+#### Challenge 3: Speed Up/Slow Down the Blink
 - Increase or decrease the delay(1000) values.
 
-**Challenge 4:** Add Another LED
+#### Challenge 4: Add Another LED
 - Adjust the code to support another LED
 - Can you make the second LED stay ON all the time?
 - Can you give it its own blinking pattern?
