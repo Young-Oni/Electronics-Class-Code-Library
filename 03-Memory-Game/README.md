@@ -7,13 +7,14 @@ A fun Arduino memory game where players watch and listen to a sequence of colore
 Build an interactive memory game using an Arduino, four LEDs, four push buttons, and a buzzer. Players must remember and repeat the sequence of lights and sounds to advance to the next round.
 
 ## Components
-Arduino Uno
-Breadboard
-4 LEDs (Red, Yellow, Blue, and Green)
-4 Push Buttons
-4 Resistors (220Ω or higher)
-Piezo Buzzer (Passive)
-Jumper Wires
+- Arduino Uno
+- Breadboard
+- 4 LEDs (Red, Yellow, Blue, and Green)
+- 4 Push Buttons
+- 4 Resistors (220Ω or higher)
+- Piezo Buzzer (Passive)
+- Jumper Wires
+
 ## Wiring
 
 ### LED Connections
@@ -53,46 +54,47 @@ If the player presses the wrong button, the game plays a game-over animation and
 The player must press the Arduino RESET button to start a new game.
 ## Challenges: Try It Yourself!
 
-### Challenge 1: Change the LED Pins
+#### Challenge 1: Change the LED Pins
 
 Change the digital pin assignments for the LEDs.
 Remember to move the LED wires to the matching pins on your Arduino.
 
-Challenge 2: Change the Game Speed
+#### Challenge 2: Change the Game Speed
 
 Experiment with the pauseTime calculation.
 Can you make the sequence play faster?
 Can you make the sequence play slower?
 
-Challenge 3: Change the Sounds
+#### Challenge 3: Change the Sounds
 
 Experiment with the frequency values assigned to each color.
 Can you give each LED a completely different sound?
 
-Challenge 4: Increase the Maximum Sequence
+#### Challenge 4: Increase the Maximum Sequence
 
 Find the maxSequence variable.
 Change its value from 50 to 30 or 60.
 How does this affect the maximum game length?
 
-Challenge 5: Add Your Own Game Features
+#### Challenge 5: Add Your Own Game Features
 
 Can you change the startup animation?
 Can you create a different game-over sound?
 Can you make the LEDs flash in a special pattern when the player wins?
 
-Bonus Challenge: Create a Winning Celebration!
+#### Bonus Challenge: Create a Winning Celebration!
 
 Can you program the Arduino to play a special light and sound animation when the player reaches a certain round?
 Can you create your own victory celebration?
-What I Learned
-How to control multiple LEDs and push buttons.
-How to use digital inputs and outputs.
-How to use arrays to store information.
-How to use random numbers to generate sequences.
-How to use functions to organize code.
-How to use if, else, and switch statements.
-How to use for and while loops.
-How to use Boolean values (true and false).
-How to generate different sounds using tone() and noTone().
-How to create an interactive game using Arduino programming.
+
+## What I Learned
+- How to control multiple LEDs and push buttons.
+- How to use digital inputs and outputs.
+- How to use arrays to store information.
+- How to use random numbers to generate sequences.
+- How to use functions to organize code.
+- How to use if, else, and switch statements.
+- How to use for and while loops.
+- How to use Boolean values (true and false).
+- How to generate different sounds using tone() and noTone().
+- How to create an interactive game using Arduino programming.
