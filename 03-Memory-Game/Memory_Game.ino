@@ -68,7 +68,6 @@ int sequence[maxSequence];
 
 // Keeps track of the player's current round.
 // The game starts at round 1.
-//
 // Every time the player completes a round, this number increases by 1.
 int roundNumber = 1;
 
@@ -78,7 +77,6 @@ int roundNumber = 1;
 // ==========================================
 
 // This section runs ONCE when the Arduino starts.
-
 void setup() {
 
   // Set all LED pins as OUTPUT.
@@ -252,7 +250,6 @@ void showSequence() {
     playColor(sequence[i]);
 
     // Calculate how long to pause between colors.
-    //
     // As the round number increases, the pause becomes shorter and the game gets harder.
     int pauseTime = 500 - (roundNumber * 10);
 
@@ -276,7 +273,6 @@ void showSequence() {
 // ==========================================
 
 // This function turns ON the LED that matches the selected color and plays its buzzer tone.
-//
 // The color number determines which LED is activated.
 
 void playColor(int color) {
@@ -363,13 +359,11 @@ void playColor(int color) {
 // PLAYER TURN
 // ==========================================
 
-// This function checks whether the player
-// correctly repeats the displayed sequence.
+// This function checks whether the player correctly repeats the displayed sequence.
 //
 // It returns:
 // true  = All button presses were correct.
 // false = At least one button press was incorrect.
-
 bool playerTurn() {
 
   // Check each color in the current sequence.
@@ -386,7 +380,6 @@ bool playerTurn() {
       return false;
     }
 
-
     // The player pressed the correct button.
     // Light up the matching LED and play its tone.
     playColor(playerInput);
@@ -394,7 +387,6 @@ bool playerTurn() {
     // Short pause before checking the next button.
     delay(100);
   }
-
 
   // If every button press was correct, return TRUE to indicate success.
   return true;
@@ -468,7 +460,6 @@ int waitForButton() {
 // ==========================================
 
 // This function waits until the player releases the button before allowing another button press.
-
 void waitForButtonRelease(int buttonPin) {
 
   // Keep checking the button while it reads LOW.
@@ -491,7 +482,6 @@ void waitForButtonRelease(int buttonPin) {
 // ==========================================
 
 // This function plays three rising buzzer tones to celebrate a successfully completed round.
-
 void successSound() {
 
   // First tone: 700 Hz.
@@ -516,7 +506,6 @@ void successSound() {
 // ==========================================
 
 // This function runs when the player presses an incorrect button.
-
 void gameOver() {
 
   // Make sure all LEDs start OFF.
